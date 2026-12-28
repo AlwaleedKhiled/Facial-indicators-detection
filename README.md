@@ -47,8 +47,8 @@ bash download_models.sh           # downloads face_landmarker.task and pose_land
 ## Run
 
 ```bash
-python demo2.py                   # webcam
-python demo2.py video.mp4         # video file
+python demo.py                   # webcam
+python demo.py video.mp4         # video file
 ```
 
 On macOS, allow the terminal to use the camera when asked.
